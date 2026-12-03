@@ -1,0 +1,32 @@
+BranchLink Technologies - Server Services
+
+SRV-DHCP-DNS
+IP address:      192.168.50.10
+Subnet mask:     255.255.255.0
+Default gateway: 192.168.50.1
+Switch port:     SW1-HQ Fa0/10 (VLAN 50)
+
+DHCP service: On
+Pool       Gateway          Start IP
+HR         192.168.10.1     192.168.10.100
+FINANCE    192.168.20.1     192.168.20.100
+IT         192.168.30.1     192.168.30.100
+MGMT       192.168.40.1     192.168.40.100
+SALES      192.168.110.1    192.168.110.100
+SUPPORT    192.168.120.1    192.168.120.100
+HYD-IT     192.168.130.1    192.168.130.100
+OPS        192.168.210.1    192.168.210.100
+ADMIN      192.168.220.1    192.168.220.100
+CHE-IT     192.168.230.1    192.168.230.100
+All pools: DNS 192.168.50.10, mask 255.255.255.0, max users 50
+
+DNS service: On
+Record: intranet.branchlink.local -> A Record -> 192.168.50.11
+
+SRV-INTRANET
+IP address:      192.168.50.11
+Subnet mask:     255.255.255.0
+Default gateway: 192.168.50.1
+DNS server:      192.168.50.10
+Switch port:     SW1-HQ Fa0/11 (VLAN 50)
+HTTP: On, page title "BranchLink Intranet"
